@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Poppins font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="index-theme">
+  <div class="layout">
+    <div class="sidebar">
+  <h1>🎶Music Hub</h1>
+  <p class="tagline">
+    <span class="top">✨Music</span>
+    <span class="middle">for</span>
+    <span class="bottom">Everyone✨</span>
+  </p>
+</div>
+
+
+    <!-- Dashboard -->
+    <main class="dashboard">
+      <div class="card" onclick="location.href='category.html?folder=feelgood'">
+        <h2>😊 Feel Good Songs</h2>
+      </div>
+      <div class="card" onclick="location.href='category.html?folder=romantic'">
+        <h2>❤️ love & Romance Songs</h2>
+      </div>
+      <div class="card" onclick="location.href='category.html?folder=workout'">
+        <h2>💪 Workout Songs</h2>
+      </div>
+      <div class="card online">
+        <h2>🌐 Online Music</h2>
+        <ul>
+          <li><a href="https://open.spotify.com/" target="_blank">Spotify</a></li>
+          <li><a href="https://www.jiosaavn.com/" target="_blank">JioSaavn</a></li>
+          <li><a href="https://music.youtube.com/" target="_blank">YouTube Music</a></li>
+        </ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
+<head>
+  <link rel="stylesheet" href="index.css"> <!-- your main css -->
+  <style>
+    /* === Sidebar Styling Fix === */
+    .sidebar {
+      background: rgba(0, 0, 0, 0.65);
+      padding: 3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .sidebar h1 {
+      font-size: 1.6rem;
+      color: #ff0077;
+      margin-bottom: 1rem;
+    }
+
+    .sidebar .tagline {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .sidebar .tagline span {
+      display: block;
+    }
+
+    .sidebar .tagline .top {
+      font-size: 3.5rem;
+    }
+
+    .sidebar .tagline .middle {
+      font-size: 2.5rem;
+      color: #ffd700;
+    }
+
+    .sidebar .tagline .bottom {
+      font-size: 3.5rem;
+    }
+  </style>
+</head>

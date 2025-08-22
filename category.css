@@ -1,0 +1,148 @@
+/* ===== Base Style ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #111;
+  color: white;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* ===== Left Panel ===== */
+.left-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #222;
+}
+
+.left-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== Right Panel ===== */
+.right-panel {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  justify-content: space-between;
+  color: #fff;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+
+  /* ✨ Elegant background theme */
+  background: linear-gradient(135deg, rgba(58,123,213,0.9), rgba(58,213,171,0.9)),
+              url("music-bg.jpg") center/cover no-repeat;
+  box-shadow: inset 0 0 30px rgba(0,0,0,0.3);
+}
+
+/* ===== Headings ===== */
+.right-panel h1 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  color: #ffcc00;
+}
+
+/* ===== Add Button ===== */
+.add-btn {
+  background: #ffcc00;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #ffdb4d;
+}
+
+/* ===== Song List ===== */
+#songList {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+#songList li {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#songList li:hover {
+  background: rgba(255, 204, 0, 0.3);
+}
+
+/* ===== Music Player ===== */
+.player {
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  margin-top: auto;
+}
+
+.player span {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* Controls */
+.controls button {
+  background: #ffcc00;
+  border: none;
+  padding: 10px;
+  margin: 0 5px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  background: #ffdb4d;
+}
+
+#progress, #volume {
+  width: 80%;
+  margin: 10px auto;
+  display: block;
+}
+
+/* ===== Back Button (bottom inside player) ===== */
+.back-btn {
+  display: block;
+  margin: 10px auto 0;
+  background: #ff5f5f;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #ff2f2f;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Category Songs</title>
+  <link rel="stylesheet" href="category.css">
+</head>
+<body class="feelgood"> <!-- class changes per category -->
+  <div class="container">
+    <!-- LEFT IMAGE -->
+    <div class="left-panel">
+      <img src="music2.jpg" alt="Music Theme">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="right-panel">
+      <h1 id="categoryTitle">FEELGOOD SONGS</h1>
+
+      <!-- Add song button -->
+      <button id="addSongBtn" class="add-btn">+ Add Song</button>
+      <input type="file" id="songInput" accept="audio/*" multiple hidden>
+
+      <!-- Song list -->
+      <ul id="songList">
+        <li>No song selected 🎵</li>
+      </ul>
+
+      <!-- Player box -->
+      <div class="player">
+        <span id="currentSong">No song selected</span>
+        <div class="controls">
+          <button id="prevBtn">⏮</button>
+          <button id="playBtn">▶</button>
+          <button id="nextBtn">⏭</button>
+        </div>
+        <input type="range" id="progress" min="0" max="100" value="0">
+        <input type="range" id="volume" min="0" max="100" value="100">
+
+        <!-- Back button inside player -->
+        <button id="backBtn" class="back-btn">← Back</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="audioPlayer"></audio>
+  <script src="category.js"></script>
+</body>
+</html>

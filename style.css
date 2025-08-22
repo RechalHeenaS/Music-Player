@@ -1,0 +1,81 @@
+body.index-theme {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url("music4.avif") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+/* Main Layout - Split screen */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;  /* left 1 part, right 2 parts */
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  background: rgba(0, 0, 0, 0.65);
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.sidebar h1 {
+  font-size: 1.6rem;   /* smaller for "Music Hub" */
+  color: #ff0077;
+  margin: 0;
+}
+
+.sidebar .tagline {
+  margin-top: 2.5rem;
+  font-size: 4.8rem;   /* larger for tagline */
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Dashboard (Right Side) */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  grid-template-rows: repeat(2, 1fr);    /* 2 rows */
+  gap: 2rem;
+  padding: 3rem;
+}
+
+/* Equal cards */
+.card {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4rem;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Online music links */
+.card.online ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.card.online li {
+  margin: 0.5rem 0;
+}
+
+.card.online a {
+  text-decoration: none;
+  color: #ffd700;
+  font-weight: 600;
+}
